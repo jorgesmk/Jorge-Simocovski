@@ -1035,6 +1035,30 @@
             .secondary-btn { margin-left:0; }
             .hero-metric strong { font-size:1.15rem; }
         }
+        /* === Passada visual: identidade própria === */
+        :root { --text-slate:#a8b2d1; }
+        ::selection { background:var(--accent-neon); color:#0a192f; }
+        .section-line { background:linear-gradient(90deg,var(--accent-neon),transparent); height:2px; }
+        .greeting { color:var(--accent-neon); font-family:'Fira Code',monospace; letter-spacing:.08em; }
+        .big-role .highlight { color:var(--accent-neon); }
+        .hero-metrics { border-top:1px solid rgba(255,95,31,.35); padding-top:1.25rem; }
+        .primary-btn:hover { background:var(--accent-neon); color:#0a192f; }
+        .project-image { position:relative; overflow:hidden; background:
+            linear-gradient(rgba(255,95,31,.07) 1px,transparent 1px),
+            linear-gradient(90deg,rgba(255,95,31,.07) 1px,transparent 1px),
+            var(--bg-light-navy);
+            background-size:28px 28px,28px 28px,auto; border-radius:12px; }
+        .project-image::after { content:""; position:absolute; left:2rem; right:2rem; bottom:1.5rem; height:56px;
+            background:linear-gradient(to top,var(--accent-neon) 0 38%,transparent 38%) 0 100%/12% 100% no-repeat,
+            linear-gradient(to top,rgba(255,95,31,.65) 0 58%,transparent 58%) 18% 100%/12% 100% no-repeat,
+            linear-gradient(to top,rgba(255,95,31,.8) 0 76%,transparent 76%) 36% 100%/12% 100% no-repeat,
+            linear-gradient(to top,var(--accent-neon) 0 100%,transparent 100%) 54% 100%/12% 100% no-repeat;
+            opacity:.55; }
+        .project-metric { color:var(--text-white); font-weight:800; letter-spacing:-.01em; text-align:center; padding-bottom:3.5rem; }
+        .approach-card { border-top:3px solid var(--accent-neon); transition:transform .25s ease,border-color .25s ease; }
+        .approach-card:hover { transform:translateY(-4px); border-color:rgba(255,95,31,.55); }
+        .exp-bullet { border-left:2px solid rgba(255,95,31,.4); padding-left:1rem; }
+        a:focus-visible, .primary-btn:focus-visible { outline:2px solid var(--accent-neon); outline-offset:3px; }
     </style>
 </head>
 <body>
