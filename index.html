@@ -1022,6 +1022,19 @@
         .hero-metric strong { display:block; font-size:1.4rem; color:var(--accent,#64ffda); }
         .hero-metric span { font-size:0.85rem; opacity:0.85; }
         .secondary-btn { margin-left:1rem; }
+        @media (max-width: 768px) {
+            .hero-metrics { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+            .secondary-btn { margin-left:0.5rem; }
+        }
+        @media (max-width: 480px) {
+            #navbar nav ul { display:flex; gap:0.7rem; }
+            #navbar nav ul li a { font-size:11px; }
+            #navbar nav ul li a .mono-number { display:none; }
+            .resume-btn { display:none; }
+            .primary-btn { display:inline-block; margin-bottom:0.75rem; }
+            .secondary-btn { margin-left:0; }
+            .hero-metric strong { font-size:1.15rem; }
+        }
     </style>
 </head>
 <body>
