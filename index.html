@@ -1063,6 +1063,18 @@
             .big-name, .big-role { overflow-wrap:break-word; }
             main { max-width:100vw; }
         }
+        /* === Ajuste visual: espaçamento e faixa de destaques === */
+        @media (min-width: 769px) {
+            section { padding:3.5rem 0; }
+            #inicio { padding-top:6rem; }
+            .section-header { margin-bottom:2rem; }
+            .hero-metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; width:100%; }
+            .hero-metric { text-align:center; }
+        }
+        @media (max-width: 768px) {
+            .hero-metric { text-align:center; }
+            .hero-metric:last-child { grid-column:1 / -1; justify-self:center; }
+        }
     </style>
 </head>
 <body>
@@ -1104,7 +1116,6 @@
                         <div class="hero-metrics">
                             <div class="hero-metric"><strong>15+ anos</strong><span>em tecnologia</span></div>
                             <div class="hero-metric"><strong>2 prêmios</strong><span>de alto desempenho no Itaú</span></div>
-                            <div class="hero-metric"><strong>3 mil</strong><span>seguidores no LinkedIn</span></div>
                             <div class="hero-metric"><strong>3 cases</strong><span>de produto e plataforma</span></div>
                         </div>
                     </div>
